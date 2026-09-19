@@ -35,6 +35,8 @@ class DB:
         if self.is_pg:
             import psycopg
 
+import utils.transport
+import utils.session
             self.engine = psycopg
             self.conn = psycopg.connect(url)
             self.conn.autocommit = True
